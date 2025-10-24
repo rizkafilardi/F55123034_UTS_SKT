@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+package geometry;
+
+// Service untuk menghitung luas berbagai bangun datar
+service GeometryService {
+	// Persegi: sisi
+	rpc HitungPersegi (PersegiRequest) returns (AreaResponse);
+	// Persegi panjang: panjang, lebar
+	rpc HitungPersegiPanjang (PersegiPanjangRequest) returns (AreaResponse);
+	// Segitiga: alas, tinggi
+	rpc HitungSegitiga (SegitigaRequest) returns (AreaResponse);
+	// Lingkaran: jari_jari
+	rpc HitungLingkaran (LingkaranRequest) returns (AreaResponse);
+}
+
+message PersegiRequest {
+	double sisi = 1;
+}
+
+message PersegiPanjangRequest {
+	double panjang = 1;
+	double lebar = 2;
+}
+
+message SegitigaRequest {
+	double alas = 1;
+	double tinggi = 2;
+}
+
+message LingkaranRequest {
+	double jari_jari = 1;
+}
+
+message AreaResponse {
+	double hasil = 1;
+}

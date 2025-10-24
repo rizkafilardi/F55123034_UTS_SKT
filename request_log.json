@@ -1,0 +1,6 @@
+[
+{"waktu":"2025-10-24T02:30:10.419Z","request":[{"bentuk":"persegi","parameter":{"sisi":5}}]},
+{"waktu":"2025-10-24T02:30:10.487Z","request":[{"bentuk":"persegi_panjang","parameter":{"panjang":10,"lebar":4}}]},
+{"waktu":"2025-10-24T02:30:10.502Z","request":[{"bentuk":"segitiga","parameter":{"alas":6,"tinggi":4}}]},
+{"waktu":"2025-10-24T02:30:10.518Z","request":[{"bentuk":"lingkaran","parameter":{"jari_jari":3}}]}
+]
